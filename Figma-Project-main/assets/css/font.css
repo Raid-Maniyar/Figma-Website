@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'Montserrat'; 
+    src: 
+         url(../Fonts/Montserrat-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat italic'; 
+    src: url('../Fonts/Montserrat-Italic-VariableFont_wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Sauce Tomato'; 
+    src: url(../Fonts/Sauce\ Tomato.otf);
+    font-weight: normal;
+    font-style: normal;
+}
